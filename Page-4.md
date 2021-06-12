@@ -75,3 +75,16 @@
       <td></td>
    </tr>
 </table>
+
+
+# 6. Reusable Codes
+
+## 6.1	Achiefment script
+### 6.1.1 Description
+Script ini di gunakan untuk membuat sebuah achiefment baru sesuai keinginan programmer
+<br>
+
+### 6.1.2 How to Use
+Dengan menanmbah kan `UnlockAchievment(AchievmentType, string)` pada suatu fungsi saat fungsi itu di eksekusi atau saat suatu flow atau ketentuan tertentu ter capai. Jangan lupa menambah kan value dari class AchievmentData pada game editor. BIla ingin menambah type achievment baru bisa menambah kan nya pada AchievmentType
+
+
