@@ -87,4 +87,5 @@ Script ini di gunakan untuk membuat sebuah achiefment baru sesuai keinginan prog
 ### 6.1.2 How to Use
 Dengan menanmbah kan `UnlockAchievment(AchievmentType, string)` pada suatu fungsi saat fungsi itu di eksekusi atau saat suatu flow atau ketentuan tertentu ter capai. Jangan lupa menambah kan value dari class AchievmentData pada game editor. BIla ingin menambah type achievment baru bisa menambah kan nya pada AchievmentType
 
-
+# 7. Other Notes
+pada game ini juga terdapat scene awal dimana player dapat memilih untuk memuat data game baik dari penyimpanan internal maupun dari penyimpanan cloud
