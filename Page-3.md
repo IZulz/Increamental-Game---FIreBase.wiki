@@ -71,3 +71,60 @@ Game ini dibuat menggunakan Unity2D Game Engine, dan dalam game ini menggunakan 
     <th>C#</th>
   </tr>
 </table>
+
+
+
+# 3. Technical Feature
+pada game increment ini menggunakan fitur Auto Collect System, Collect PerTap, Upgrade/Unlock Resource dan Achiefment
+<br>
+
+## 3.1 Auto Collect System <br>
+Game akan secara otomatis mengambil gold dari semua resource yang ada.
+
+### 3.1.1 Solution 1  
+> Dengan cara menerapkan fungsi singleton pada scritp dan menggunakan `[System.Serializable]` agar value bisa di serialize
+### 3.1.2 Solution 2
+> bisa dengan membuat script baru tetapi akan mempersulit pengerjaan
+### 3.1.3 Selected Implementation
+> Soliution 1 lebih mempermudah pengerjaan dan mempersingkat waktu
+<br>
+
+## 3.2 Collect PerTap <br>
+Saat Player menyentuh layar gold akan bertambah sesuai value gold perTap
+
+### 3.2.1 Solution 1  
+> dengan membuat prefabs text, dan memunculkannya saat di tap lalu menambah gold sesuai dari value yang sudah di serialize
+
+### 3.2.2 Selected Implementation
+> Solution 1 adalah alangkah tercepat dan paling masuk akal.
+<br>
+
+## 3.3 Upgrade/Unlock Resource <br>
+Player dapat meng-Upgrade/Unlock Resource dengan jumlah gold yang lebih atau sama dengan harga gold untuk Upgrade/Unlock Resource
+
+### 3.3.1 Solution 1  
+> dengan mengambil value serialize 'UpgradeCost' dan 'UnlockCost', dan dan mencocokannya dengan gold yang ada. Dan gold yang ada ti dak boleh kurang dari 'UpgradeCost' dan 'UnlockCost'.
+
+### 3.3.2 Selected Implementation
+> Solution 1 adalah alangkah tercepat.
+<br>
+
+## 3.4 Achiefment <br>
+Saat Player melakukan atau mengerjakan sesuatu akan mendapat suatu prestasi.
+
+### 3.4.1 Solution 1  
+> membuat sebuah Scritp singleton dan membuat achiefmemet/prestasi tertentu saat player berhasil melakukan nya.
+
+### 3.4.2 Selected Implementation
+> Solution 1 adalah langkah tercepat dan sesuai.
+<br>
+
+## 3.4 Cloudsave/Localsave <br>
+Player bisa mennyimpan data game pada cloud
+
+### 3.4.1 Solution 1  
+> dengan membuat firebase sederhana dan meng-import sdk firebase serta membuat script baur untuk menyimpan data tersebut baik save local maupun save cloud
+
+### 3.4.2 Selected Implementation
+> Solution 1 adalah langkah tercepat dan sesuai.
+
